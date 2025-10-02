@@ -1,0 +1,188 @@
+{
+  "water": [
+    {
+      "name": "Vitorlás halfarkú (Sailfish)",
+      "speed_kmh": 110,
+      "habitat": "óceán",
+      "img": "https://images.unsplash.com/photo-1674606844137-40e5b1239df1?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8U2FpbGZpc2h8ZW58MHx8MHx8fDA%3D"
+    },
+    {
+      "name": "Kardhal (Swordfish)",
+      "speed_kmh": 95,
+      "habitat": "óceán",
+      "img": "https://images.unsplash.com/photo-1637308101513-10f6e78d5514?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "name": "Tonhal (Tuna)",
+      "speed_kmh": 75,
+      "habitat": "óceán",
+      "img": "https://images.unsplash.com/photo-1697030891256-36a3770cddde?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8VHVuYXxlbnwwfHwwfHx8MA%3D%3D"
+    },
+    {
+      "name": "Barrakuda",
+      "speed_kmh": 58,
+      "habitat": "trópusi vizek",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Barracuda_laban.jpg"
+    },
+    {
+      "name": "Makó cápa (Shortfin Mako Shark)",
+      "speed_kmh": 74,
+      "habitat": "óceán",
+      "img": "https://cdn.britannica.com/79/65379-050-5CF52BAC/Shortfin-mako-shark-seas.jpg"
+    },
+    {
+      "name": "Orka (Killer Whale)",
+      "speed_kmh": 56,
+      "habitat": "óceán",
+      "img": "https://images.unsplash.com/photo-1721750887731-a0c76043092d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8S2lsbGVyJTIwV2hhbGV8ZW58MHx8MHx8fDA%3D"
+    },
+    {
+      "name": "Delfin (Common Dolphin)",
+      "speed_kmh": 60,
+      "habitat": "óceán",
+      "img": "https://ichef.bbci.co.uk/images/ic/1920x1080/p0309k18.jpg"
+    },
+    {
+      "name": "Repülő hal (Flying Fish)",
+      "speed_kmh": 56,
+      "habitat": "meleg tengerek",
+      "img": ""
+    },
+    {
+      "name": "Vörös makréla (Horse Mackerel)",
+      "speed_kmh": 50,
+      "habitat": "óceán, part menti vizek",
+      "img": "https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/643ac495d76372001d7ffe25.png"
+    },
+    {
+      "name": "Fehér cápa (Great White Shark)",
+      "speed_kmh": 40,
+      "habitat": "óceán",
+      "img": "https://gizmodo.com/app/uploads/2025/09/great-white-shark.jpg"
+    }
+  ],
+  "air": [
+    {
+      "name": "Vándorsólyom (Peregrine Falcon)",
+      "speed_kmh": 389,
+      "habitat": "cliffs, mountains, cities",
+      "img": "https://plus.unsplash.com/premium_photo-1661909235962-12afdb447d3b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8UGVyZWdyaW5lJTIwRmFsY29ufGVufDB8fDB8fHww"
+    },
+    {
+      "name": "Szirti sas (Golden Eagle)",
+      "speed_kmh": 240,
+      "habitat": "mountains, open country",
+      "img": "https://abcbirds.org/wp-content/uploads/2015/03/Golden-Eagle_Jesus-Giraldo-Gutierrez-Shutterstock.jpg"
+    },
+    {
+      "name": "Szürke fejű albatrosz (Grey-headed Albatross)",
+      "speed_kmh": 127,
+      "habitat": "southern oceans",
+      "img": "https://cdn.download.ams.birds.cornell.edu/api/v2/asset/116224931/900"
+    },
+    {
+      "name": "Sarkantyús lúd (Spur-winged Goose)",
+      "speed_kmh": 142,
+      "habitat": "wetlands, rivers",
+      "img": "https://birdlifedata.blob.core.windows.net/species-images/22680057.jpg"
+    },
+    {
+      "name": "Örvös bukó (Red-breasted Merganser)",
+      "speed_kmh": 130,
+      "habitat": "lakes, rivers, coasts",
+      "img": "https://www.allaboutbirds.org/guide/assets/og/627018703-1200px.jpg"
+    },
+    {
+      "name": "Sziporka madár / fregattmadár (Frigatebird)",
+      "speed_kmh": 153,
+      "habitat": "tropical oceans",
+      "img": "https://latinrootstravel.com/wp-content/uploads/2020/01/Magnificent-Frigatebirds-1.jpg?x75777"
+    },
+    {
+      "name": "Vörösfejű réce (Canvasback Duck)",
+      "speed_kmh": 116,
+      "habitat": "lakes, marshes",
+      "img": "https://media.audubon.org/nas_birdapi_hero/h_canvasback_004_flickr_winter_briankushner_breeding_adult_male.jpg"
+    },
+    {
+      "name": "Sziklák galambja (Rock Dove / Pigeon)",
+      "speed_kmh": 148,
+      "habitat": "urban areas, cliffs",
+      "img": "https://www.allaboutbirds.org/guide/assets/photo/308065631-480px.jpg"
+    },
+    {
+      "name": "Sarlósfecske (White-throated Needletail)",
+      "speed_kmh": 169,
+      "habitat": "forests, open skies",
+      "img": "https://www.birdguides-cdn.com/cdn/articles/IMG_1461___.jpg"
+    },
+    {
+      "name": "Vándorsólyom alfaj / kerecsensólyom rokona (Gyrfalcon)",
+      "speed_kmh": 209,
+      "habitat": "Arctic tundra, coasts",
+      "img": "https://gilligalloubird.com/cdn/shop/articles/gyrfalcon-perched_0058a4d9-39ea-41f8-8c46-158aef15731a.jpg?v=1739330205"
+    }
+  ],
+  "ground": [
+    {
+      "name": "Gepárd (Cheetah)",
+      "speed_kmh": 120,
+      "habitat": "savannah, grasslands",
+      "img": "https://www.irun2iran.com/wp-content/uploads/2018/12/cheetah.jpeg"
+    },
+    {
+      "name": "Villásszarvú antilop (Pronghorn Antelope)",
+      "speed_kmh": 98,
+      "habitat": "North American plains",
+      "img": "https://images.squarespace-cdn.com/content/v1/63541518d66db9131dd15ed4/9f2e918f-469b-4c18-b116-149fa39097e2/Pronghorn-buck.jpg"
+    },
+    {
+      "name": "Springbok (Springbok)",
+      "speed_kmh": 88,
+      "habitat": "southern Africa",
+      "img": "https://www.valdevie.co.za/wp-content/uploads/2023/05/1M8A5500-e1683632311377-1024x758.jpg"
+    },
+    {
+      "name": "Oroszlán (Lion)",
+      "speed_kmh": 80,
+      "habitat": "African savannah",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a6/020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "name": "Vízibivaly / gnú (Wildebeest)",
+      "speed_kmh": 80,
+      "habitat": "African plains",
+      "img": "https://images.takeshape.io/86ce9525-f5f2-4e97-81ba-54e8ce933da7/dev/4631f61d-a4c8-4297-914d-cfd63773a1a9/57_Blue%20Wildebeest_2_Wikimedia%20Commons.jpg"
+    },
+    {
+      "name": "Thomson gazella (Thomson’s Gazelle)",
+      "speed_kmh": 80,
+      "habitat": "East African grasslands",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/69/2009-thom-gazelle.jpg"
+    },
+    {
+      "name": "Quarter ló (Quarter Horse)",
+      "speed_kmh": 88,
+      "habitat": "domestic, grasslands",
+      "img": "https://a-z-animals.com/media/2022/06/American-Quarter-Horse-stallion.jpg"
+    },
+    {
+      "name": "Strucc (Ostrich)",
+      "speed_kmh": 70,
+      "habitat": "African savannah, deserts",
+      "img": "https://cdn.hswstatic.com/gif/ostrich.jpg"
+    },
+    {
+      "name": "Agár (Greyhound)",
+      "speed_kmh": 72,
+      "habitat": "domestic, open fields",
+      "img": "https://www.trupanion.com/images/trupanionwebsitelibraries/bg/greyhound-running-forward.jpg?sfvrsn=e015f94_5"
+    },
+    {
+      "name": "Jávor (Elk)",
+      "speed_kmh": 72,
+      "habitat": "forests, meadows",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Bull.elk.8.24.2014.jpg"
+    }
+  ]
+}
